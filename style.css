@@ -1,0 +1,16 @@
+body {
+  text-align: center;
+  padding-top: 100px;
+  font-family: Arial;
+  transition: 0.3s;
+}
+
+.claro {
+  background-color: white;
+  color: black;
+}
+
+.escuro {
+  background-color: black;
+  color: white;
+}
